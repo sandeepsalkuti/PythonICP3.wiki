@@ -5,15 +5,15 @@ In this module we dealt with introduction and hands-on experience on topics like
 **### Problem1: Class creation and Inheritance**
 
 **### Solution:**
-Created a class named Employee with default constructor named init and a method called avrg to calculate the average salary of employees given this can be done by taking each salary value from user and appending it to empty list and at end diving it with count of employees. Similarly created child class named Fulltimeemployee and inherited parent class here and constructor and methods of parent are inherited using super keyword and at end created instance and passed values to class and it outs the average salary to screen.Below is attached working output screenshot. 
+Created a class named Employee with default constructor named init and a method called avrg to calculate the average salary of employees given this can be done by taking each salary value from user and appending it to empty list and at end dividing it with count of employees. Similarly created child class named Fulltimeemployee and inherited parent class here as well as constructor and methods of parent are inherited using super keyword and at the end created instance and passed values to class where it outs the average salary to screen.Below is attached working output screenshot. 
 
 ![](https://github.com/sandeepsalkuti/PythonICP3/blob/master/screenshots/emp.JPG)
 
-**### Problem2: Webscraping **
+**### Problem2: Webscraping**
 
 **### Solution:**
 
-Imported required libraries like requests and BeautifulSoup then opened the given link "https://en.wikipedia.org/wiki/Deep_learning" and parsed using html parser for scaping the content. Scraped title of the page and next found all attribute tags in the link and used for loop to go through each tag and extracted href content i.e.,links and finally saved those links in file and below is attached working output screenshot. 
+Imported required libraries like requests and BeautifulSoup then opened the given link "https://en.wikipedia.org/wiki/Deep_learning" and parsed using html parser for scraping the content. Scraped title of the page and next found all attribute tags in the link and used for loop to go through each tag and extracted href content i.e.,links and finally saved those links in file and below is attached working output screenshot. 
 
 ![](https://github.com/sandeepsalkuti/PythonICP3/blob/master/screenshots/webscape.JPG)
 
